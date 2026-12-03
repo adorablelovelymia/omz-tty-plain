@@ -26,6 +26,14 @@ git 状态符号：`?` 未跟踪、`+` 已暂存、`!` 已修改、`-` 已删除
 
 ## 安装
 
+> 这是私人仓库，clone 需要 GitHub 认证。三种方式任选：
+>
+> ```bash
+> gh repo clone adorablelovelymia/omz-tty-plain            # 已 gh auth login
+> git clone https://<用户名>:<PAT>@github.com/adorablelovelymia/omz-tty-plain.git
+> git clone git@github.com:adorablelovelymia/omz-tty-plain.git   # 已配 SSH key
+> ```
+
 ```bash
 git clone https://github.com/adorablelovelymia/omz-tty-plain.git ~/omz-tty-plain
 ln -sf ~/omz-tty-plain/tty-plain.zsh-theme ~/.oh-my-zsh/custom/themes/tty-plain.zsh-theme
