@@ -27,7 +27,8 @@ git 状态符号：`?` 未跟踪、`+` 已暂存、`!` 已修改、`-` 已删除
 ## 安装
 
 ```bash
-git clone https://github.com/adorablelovelymia/omz-tty-plain.git ~/.oh-my-zsh/custom/themes/tty-plain.zsh-theme
+git clone https://github.com/adorablelovelymia/omz-tty-plain.git ~/omz-tty-plain
+ln -sf ~/omz-tty-plain/tty-plain.zsh-theme ~/.oh-my-zsh/custom/themes/tty-plain.zsh-theme
 ```
 
 然后在 `~/.zshrc` 里设置：
